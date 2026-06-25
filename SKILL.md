@@ -5,7 +5,7 @@ license: MIT
 compatibility: opencode
 metadata:
   author: "yawpe"
-  version: "1.0"
+  version: "2.0"
   category: architecture
   language: zh-CN
 ---
